@@ -1,5 +1,5 @@
 {
-  "name": "@loadmaster/rmbg-web",
+  "name": "@loadmaster/freesticker",
   "version": "0.1.0",
   "description": "In-browser AI background removal — no server, no account, no uploads. Powered by RMBG-1.4 + onnxruntime-web.",
   "author": "Dave Awatere <loadmastercapital@gmail.com>",

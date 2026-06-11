@@ -1,4 +1,4 @@
-# @loadmaster/rmbg-web
+# @loadmaster/freesticker
 
 In-browser AI background removal. No server. No account. No uploads.
 
@@ -7,7 +7,7 @@ Powered by [RMBG-1.4](https://huggingface.co/briaai/RMBG-1.4) + onnxruntime-web.
 ## Install
 
 ```bash
-npm install @loadmaster/rmbg-web onnxruntime-web
+npm install @loadmaster/freesticker onnxruntime-web
 ```
 
 > `onnxruntime-web` is a peer dependency — you control the version.
@@ -15,7 +15,7 @@ npm install @loadmaster/rmbg-web onnxruntime-web
 ## Usage
 
 ```ts
-import { createRemover } from '@loadmaster/rmbg-web';
+import { createRemover } from '@loadmaster/freesticker';
 
 const remover = createRemover();
 
@@ -86,7 +86,7 @@ Terminates the Web Worker. Call this when you're done (e.g. component unmount).
 
 ```tsx
 import { useEffect, useRef } from 'react';
-import { createRemover, type Remover } from '@loadmaster/rmbg-web';
+import { createRemover, type Remover } from '@loadmaster/freesticker';
 
 export function useRemover() {
   const ref = useRef<Remover | null>(null);
@@ -100,7 +100,7 @@ export function useRemover() {
 
 ```ts
 import { onUnmounted } from 'vue';
-import { createRemover } from '@loadmaster/rmbg-web';
+import { createRemover } from '@loadmaster/freesticker';
 
 const remover = createRemover();
 onUnmounted(() => remover.destroy());
@@ -110,7 +110,7 @@ onUnmounted(() => remover.destroy());
 
 ```html
 <script type="module">
-  import { createRemover } from 'https://cdn.jsdelivr.net/npm/@loadmaster/rmbg-web/dist/index.js';
+  import { createRemover } from 'https://cdn.jsdelivr.net/npm/@loadmaster/freesticker/dist/index.js';
   const remover = createRemover();
   // ...
 </script>
