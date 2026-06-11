@@ -1,0 +1,4 @@
+node_modules/
+dist/
+src/worker-code.generated.ts
+*.tsbuildinfo

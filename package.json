@@ -1,0 +1,43 @@
+{
+  "name": "@loadmaster/rmbg-web",
+  "version": "0.1.0",
+  "description": "In-browser AI background removal — no server, no account, no uploads. Powered by RMBG-1.4 + onnxruntime-web.",
+  "author": "Dave Awatere <loadmastercapital@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loadmastercapital/rmbg-web.git"
+  },
+  "homepage": "https://freestickers.app",
+  "keywords": [
+    "background-removal", "remove-background", "rmbg", "ai", "onnx",
+    "webgl", "wasm", "sticker", "image-processing", "browser"
+  ],
+  "type": "module",
+  "main":    "./dist/index.cjs",
+  "module":  "./dist/index.js",
+  "types":   "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types":   "./dist/index.d.ts",
+      "import":  "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build:worker": "node scripts/bundle-worker.mjs",
+    "build:lib":    "tsup",
+    "build":        "npm run build:worker && npm run build:lib",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "onnxruntime-web": ">=1.17.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "onnxruntime-web": "^1.26.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.8.3"
+  }
+}
